@@ -9,9 +9,8 @@
         "fmt": "prettier . --write",
         "build": "tsc && chmod 755 dist/index.js"
     },
-    "packageManager": "pnpm@12.18.0",
     "dependencies": {
-        "@cfworker/json-schema": "^4.1.6",
+        "@cfworker/json-schema": "^4.1.7",
         "@modelcontextprotocol/server": "2.4.0",
         "ky": "^2.2.0",
         "zod": "^4.6.7"
@@ -20,8 +19,8 @@
         "@eslint/js": "^10.0.1",
         "@eslint/json": "^2.1.1",
         "@eslint/markdown": "^8.0.3",
-        "@types/node": "^26.6.10",
-        "eslint": "^10.15.0",
+        "@types/node": "^26.6.11",
+        "eslint": "^10.16.0",
         "globals": "^17.14.0",
         "jiti": "^2.7.0",
         "prettier": "^3.10.1",

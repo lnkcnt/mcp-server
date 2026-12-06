@@ -190,8 +190,8 @@ importers:
   .:
     dependencies:
       '@cfworker/json-schema':
-        specifier: ^4.1.7
-        version: 4.1.7
+        specifier: ^4.1.8
+        version: 4.1.8
       '@modelcontextprotocol/server':
         specifier: 2.4.0
         version: 2.4.0
@@ -206,8 +206,8 @@ importers:
         specifier: ^10.0.1
         version: 10.0.1(eslint@10.16.0(jiti@2.7.0))
       '@eslint/json':
-        specifier: ^2.1.1
-        version: 2.1.1
+        specifier: ^2.1.2
+        version: 2.1.2
       '@eslint/markdown':
         specifier: ^9.0.0
         version: 9.0.0
@@ -227,8 +227,8 @@ importers:
         specifier: runtime:26.14.0
         version: runtime:26.14.0
       prettier:
-        specifier: ^3.10.1
-        version: 3.10.1
+        specifier: ^3.10.2
+        version: 3.10.2
       tsx:
         specifier: ^4.23.15
         version: 4.23.15
@@ -247,8 +247,8 @@ packages:
   '@cacheable/utils@2.5.0':
     resolution: {integrity: sha512-buipgOVDkkPXNR5+xBpDw7Zk2n1EvU7qBJCNUcL7rhQ//kfpOXPAvQ511Os0vpLYJ1pZnvudNytkQt2hst3wqA==}
 
-  '@cfworker/json-schema@4.1.7':
-    resolution: {integrity: sha512-X/SpuO5UlfOsqkKSBKSlBUjp7oO22MspkhhqeaoU8aKOF6m8SR5Lue0kX/jujURN4xEvHa0ntWA2V3/DmXqN6w==}
+  '@cfworker/json-schema@4.1.8':
+    resolution: {integrity: sha512-VwbbNDbsYFimYnp9xSdm37HwWj8EAomlWWdPB37wzxUF6CREMB5jXvJB2+/EwLiOVmbyotefzWekLWCwVhMM8Q==}
 
   '@esbuild/aix-ppc64@0.28.2':
     resolution: {integrity: sha512-XExcO+dvLKvVtNTibSTBej1NCAbaGhWn9Ww1ZPx80qsahhPFe/8jgWP0IchNe0F3HwkU7n8ejhH8bjonqht8mQ==}
@@ -437,8 +437,8 @@ packages:
       eslint:
         optional: true
 
-  '@eslint/json@2.1.1':
-    resolution: {integrity: sha512-ffVzPZALaJzxuo46ggBtJ9c8YBWKLMh/R35aFBHk/dRobmFNortJlHJfBWbHGuydoFeVZbvPy0PLX2wvCI9T9w==}
+  '@eslint/json@2.1.2':
+    resolution: {integrity: sha512-PwlV4KEEAD+Yni9wBIFb7/Pv/Hl0QoncfgkrDV5QixenlOFSzuNA9OCq4TXwbQxaII6ouMWSdAxvpvA/frW7OA==}
     engines: {node: ^20.19.0 || ^22.13.0 || >=24}
 
   '@eslint/markdown@9.0.0':
@@ -736,8 +736,8 @@ packages:
   flat-cache@6.1.23:
     resolution: {integrity: sha512-f++BY9pTk+983xK1FLzlLpmM0i0z+jHmx3QESGkURMXujQZz1k5wzwX6hjnQ8goaD0B+sYnDK1yZ6MTyZfUaqA==}
 
-  flatted@3.5.1:
-    resolution: {integrity: sha512-qzp88St5qssOkS6hnWEvsFqE6SGoQtamMc6ghNo2s2idGn3rvHl/mdmLKQr5egZeVcqHfVCXtPoY+DP0flzPTg==}
+  flatted@3.6.1:
+    resolution: {integrity: sha512-y+dSAAo8rcx1/R6Z3XbZkNN2bou7nx+EhemVqSpklBZdLCxJbtCG4WnuGXrDanpFht8umbN0+4BLlf8wtDoLhg==}
 
   format@0.2.2:
     resolution: {integrity: sha512-wzsgA6WOq+09wrU1tsJ09udeR/YZRaeArL9e1wPbFg3GG2yDnC2ldKpxs4xunpFF9DgqCqOIra3bc1HWrJ37Ww==}
@@ -860,8 +860,8 @@ packages:
   mdast-util-phrasing@4.1.0:
     resolution: {integrity: sha512-TqICwyvJJpBwvGAMZjj4J2n0X8QWp21b9l0o7eXyVJ25YNWYbJDVIyD1bZXE6WtV6RmKJVYmQAKWa0zWOABz2w==}
 
-  mdast-util-to-markdown@2.2.5:
-    resolution: {integrity: sha512-mxOMQQ8NgisvTarkSUqZwi6GmzNo490V932DpEK/0+OETIeVJBzq4QuMt45fqqcsF5EYMlJENjSSAZxh89VJsg==}
+  mdast-util-to-markdown@2.2.6:
+    resolution: {integrity: sha512-GDbyC4afP2aT/HEji0xCZw2EC3rx38tYMXPPM9nMPEVd9VF1876GjqxxIgne6IwrmywDRbMv4p1+uBNrmmAROA==}
 
   mdast-util-to-string@4.0.0:
     resolution: {integrity: sha512-0H44vDimn51F0YwvxSJSm0eCDOJTRlmN0R1yBh4HLj9wiV1Dn0QoXGbvFAWj2hSItVTlCmBF1hqKlIyUBVFLPg==}
@@ -1107,8 +1107,8 @@ packages:
     resolution: {integrity: sha512-vkcDPrRZo1QZLbn5RLGPpg/WmIQ65qoWWhcGKf/b5eplkkarX0m9z8ppCat4mlOqUsWpyNuYgO3VRyrYHSzX5g==}
     engines: {node: '>= 0.8.0'}
 
-  prettier@3.10.1:
-    resolution: {integrity: sha512-70vp3ZUYoPlFbF9uiTdXHUUCGEIp7d4+6p+8DYbkm2jP7x/3i/paXVF6dopSI3zd/CEitrZN1rc4i85xWmmXlg==}
+  prettier@3.10.2:
+    resolution: {integrity: sha512-VQGIFOC0JNYLvfT57+Tre9wvgpc1Njx0JcnTDwRD6IFQGPTfPMghvi2A7gSwa/I0emKTK4KpBIN4mWYHyCDNDQ==}
     engines: {node: '>=14'}
     hasBin: true
 
@@ -1218,7 +1218,7 @@ snapshots:
       hashery: 1.5.1
       keyv: 5.6.0
 
-  '@cfworker/json-schema@4.1.7': {}
+  '@cfworker/json-schema@4.1.8': {}
 
   '@esbuild/aix-ppc64@0.28.2':
     optional: true
@@ -1325,7 +1325,7 @@ snapshots:
     optionalDependencies:
       eslint: 10.16.0(jiti@2.7.0)
 
-  '@eslint/json@2.1.1':
+  '@eslint/json@2.1.2':
     dependencies:
       '@eslint/core': 1.2.1
       '@eslint/plugin-kit': 0.7.3
@@ -1695,10 +1695,10 @@ snapshots:
   flat-cache@6.1.23:
     dependencies:
       cacheable: 2.5.0
-      flatted: 3.5.1
+      flatted: 3.6.1
       hookified: 1.15.1
 
-  flatted@3.5.1: {}
+  flatted@3.6.1: {}
 
   format@0.2.2: {}
 
@@ -1794,7 +1794,7 @@ snapshots:
       devlop: 1.1.0
       escape-string-regexp: 5.0.0
       mdast-util-from-markdown: 2.1.0
-      mdast-util-to-markdown: 2.2.5
+      mdast-util-to-markdown: 2.2.6
       micromark-extension-frontmatter: 2.0.0
     transitivePeerDependencies:
       - supports-color
@@ -1812,7 +1812,7 @@ snapshots:
       '@types/mdast': 4.0.4
       devlop: 1.1.0
       mdast-util-from-markdown: 2.1.0
-      mdast-util-to-markdown: 2.2.5
+      mdast-util-to-markdown: 2.2.6
       micromark-util-normalize-identifier: 2.0.1
     transitivePeerDependencies:
       - supports-color
@@ -1821,7 +1821,7 @@ snapshots:
     dependencies:
       '@types/mdast': 4.0.4
       mdast-util-from-markdown: 2.1.0
-      mdast-util-to-markdown: 2.2.5
+      mdast-util-to-markdown: 2.2.6
     transitivePeerDependencies:
       - supports-color
 
@@ -1831,7 +1831,7 @@ snapshots:
       devlop: 1.1.0
       markdown-table: 3.1.0
       mdast-util-from-markdown: 2.1.0
-      mdast-util-to-markdown: 2.2.5
+      mdast-util-to-markdown: 2.2.6
       mdast-util-to-string: 4.0.0
       unist-util-visit: 5.2.0
     transitivePeerDependencies:
@@ -1842,7 +1842,7 @@ snapshots:
       '@types/mdast': 4.0.4
       devlop: 1.1.0
       mdast-util-from-markdown: 2.1.0
-      mdast-util-to-markdown: 2.2.5
+      mdast-util-to-markdown: 2.2.6
     transitivePeerDependencies:
       - supports-color
 
@@ -1854,7 +1854,7 @@ snapshots:
       mdast-util-gfm-strikethrough: 2.0.1
       mdast-util-gfm-table: 2.0.1
       mdast-util-gfm-task-list-item: 2.0.1
-      mdast-util-to-markdown: 2.2.5
+      mdast-util-to-markdown: 2.2.6
     transitivePeerDependencies:
       - supports-color
 
@@ -1865,7 +1865,7 @@ snapshots:
       devlop: 1.1.0
       longest-streak: 3.1.0
       mdast-util-from-markdown: 2.1.0
-      mdast-util-to-markdown: 2.2.5
+      mdast-util-to-markdown: 2.2.6
       unist-util-remove-position: 5.0.0
     transitivePeerDependencies:
       - supports-color
@@ -1875,7 +1875,7 @@ snapshots:
       '@types/mdast': 4.0.4
       unist-util-is: 6.0.1
 
-  mdast-util-to-markdown@2.2.5:
+  mdast-util-to-markdown@2.2.6:
     dependencies:
       '@types/mdast': 4.0.4
       '@types/unist': 3.0.3
@@ -2143,7 +2143,7 @@ snapshots:
 
   prelude-ls@1.2.1: {}
 
-  prettier@3.10.1: {}
+  prettier@3.10.2: {}
 
   punycode@2.3.1: {}
 

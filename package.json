@@ -2,9 +2,13 @@
     "name": "lnkcnt-mcp-server",
     "private": true,
     "type": "module",
+    "main": "dist/index.js",
+    "bin": {
+        "lnkcnt-mcp-server": "dist/index.js"
+    },
     "scripts": {
         "dev": "tsx watch src/index.ts",
-        "start": "node src/index.ts",
+        "start": "node dist/index.js",
         "lint": "eslint .",
         "fmt": "prettier . --write",
         "build": "tsc && chmod 755 dist/index.js"

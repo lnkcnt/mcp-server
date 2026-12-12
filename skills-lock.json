@@ -1,0 +1,12 @@
+{
+  "skills": {
+    "build-mcp-server": {
+      "commit": "c976f697a0dd0ea98e9836908c6954f490674239",
+      "computedHash": "cb57872eb4a6129b5c621dc7f35558a35612c96e43f212a13abfa55797cbbb65",
+      "skillPath": "plugins/mcp-server-dev/skills/build-mcp-server/SKILL.md",
+      "source": "anthropics/claude-plugins-official",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}

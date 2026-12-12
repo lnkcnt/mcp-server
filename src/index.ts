@@ -14,8 +14,12 @@ const url = urlValidator.safeParse(args.positionals[0]);
  * 새로운 MCP 서버 인스턴스를 생성합니다.
  */
 function createServer(): McpServer {
-    const instanceUrl = url.data!.endsWith("/")
-        ? url.data?.slice(0, -1)
+    if (!url || !url.data) {
+        throw new Error("인스턴스 URL이 필요합니다.");
+    }
+
+    const instanceUrl = url.data.endsWith("/")
+        ? url.data.slice(0, -1)
         : url.data;
     const server = new McpServer(
         {
@@ -81,7 +85,7 @@ function createServer(): McpServer {
                 message: z.optional(z.string()),
                 id: z.optional(z.nanoid()),
                 redirect_url: z.optional(z.httpUrl()),
-                click_count: z.optional(z.number().nonnegative()),
+                click_count: z.optional(z.number().nonnegative().int()),
                 clicks: z.optional(
                     z.array(z.object({ date: z.iso.datetime() }))
                 ),
@@ -122,7 +126,7 @@ function createServer(): McpServer {
             }),
             outputSchema: z.object({
                 success: z.boolean(),
-                reportId: z.optional(z.number().nonnegative()),
+                reportId: z.optional(z.number().nonnegative().int()),
                 error: z.optional(z.string()),
             }),
         },
@@ -148,10 +152,10 @@ function createServer(): McpServer {
                 "Gets stat (click counts) of shortened URL. Management ID is required.",
             inputSchema: z.object({
                 id: z.string().length(32),
-                startYear: z.number().positive(),
-                startMonth: z.number().min(1).max(12),
-                endYear: z.optional(z.number().positive()),
-                endMonth: z.optional(z.number().min(1).max(12)),
+                startYear: z.number().positive().int(),
+                startMonth: z.number().min(1).max(12).int(),
+                endYear: z.optional(z.number().positive().int()),
+                endMonth: z.optional(z.number().min(1).max(12).int()),
             }),
             outputSchema: z.object({
                 success: z.boolean(),
@@ -159,7 +163,7 @@ function createServer(): McpServer {
                 data: z.array(
                     z.object({
                         date: z.iso.date(),
-                        sum: z.number().nonnegative(),
+                        sum: z.number().nonnegative().int(),
                     })
                 ),
             }),

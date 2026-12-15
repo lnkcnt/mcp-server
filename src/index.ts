@@ -4,6 +4,11 @@ import { z } from "zod";
 import ky, { HTTPError, type Options } from "ky";
 import { serveStdio } from "@modelcontextprotocol/server/stdio";
 import { parseArgs } from "node:util";
+import { readFileSync } from "node:fs";
+
+const packageJson = JSON.parse(
+    readFileSync(new URL("../package.json", import.meta.url), "utf-8")
+) as { version: string };
 
 const args = parseArgs({
     allowPositionals: true,
@@ -78,7 +83,7 @@ function createServer(): McpServer {
     const server = new McpServer(
         {
             name: "lnkcnt-mcp",
-            version: "1.0.0",
+            version: packageJson.version,
         },
         {
             instructions:

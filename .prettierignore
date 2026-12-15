@@ -1,3 +1,5 @@
 .agents/
 pnpm-lock.yaml
 pnpm-workspace.yaml
+.claude/settings.local.json
+skills-lock.json

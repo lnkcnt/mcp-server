@@ -1,6 +1,31 @@
-# lnkcnt-mcp-server
+# @lnkcnt/mcp-server
 
 lnkcnt를 LLM으로 이용하세요!
+
+## 요구 사항
+
+- Node.js 22 이상
+
+## 실행
+
+```sh
+npx -y @lnkcnt/mcp-server <lnkcnt-instance-url>
+```
+
+lnkcnt 인스턴스 URL(`http` 또는 `https`)은 필수 인자입니다.
+
+MCP 클라이언트(Codex, Claude Code, Antigravity 등)에 등록하는 예시:
+
+```json
+{
+    "mcpServers": {
+        "lnkcnt-mcp-server": {
+            "command": "npx",
+            "args": ["-y", "@lnkcnt/mcp-server", "<lnkcnt-instance-url>"]
+        }
+    }
+}
+```
 
 ## 포함된 도구
 
@@ -11,11 +36,9 @@ lnkcnt를 LLM으로 이용하세요!
 
 > 참고: `get_url_info`, `get_url_stats`의 `id` 파라미터는 `manageId`로, `report_url`의 `id` 파라미터는 `shortId`로 변경되었습니다.
 
-## 요구 사항
+## 개발
 
-- pnpm
-
-## 실행
+pnpm이 필요합니다.
 
 1. 의존성 설치
 
@@ -25,20 +48,6 @@ lnkcnt를 LLM으로 이용하세요!
 
     `pnpm build`
 
-    서버는 `dist/index.js`를 실행하므로, 시작 전에 반드시 빌드가 먼저 되어 있어야 합니다.
+3. 빌드 결과 실행
 
-3. MCP 클라이언트(Codex, Claude Code, Antigravity 등)에 등록
-
-예시:
-
-```json
-{
-    "mcpServers": {
-        "lnkcnt-mcp-server": {
-            "command": "node",
-            "args": ["dist/index.js", "lnkcnt-instance-url"],
-            "cwd": "/your-project-path/lnkcnt-mcp"
-        }
-    }
-}
-```
+    `pnpm start <lnkcnt-instance-url>`

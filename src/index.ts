@@ -8,7 +8,7 @@ import { parseArgs } from "node:util";
 const args = parseArgs({
     allowPositionals: true,
 });
-const urlValidator = z.url();
+const urlValidator = z.url({ protocol: /^https?$/ });
 const url = urlValidator.safeParse(args.positionals[0]);
 const api = ky.create({
     timeout: 10_000,

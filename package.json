@@ -1,8 +1,28 @@
 {
     "name": "@lnkcnt/mcp-server",
+    "description": "Use lnkcnt with LLMs through MCP",
+    "keywords": [
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "llm",
+        "lnkcnt"
+    ],
     "type": "module",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "license": "MIT",
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/lnkcnt/mcp-server.git"
+    },
+    "homepage": "https://github.com/lnkcnt/mcp-server#readme",
+    "bugs": {
+        "url": "https://github.com/lnkcnt/mcp-server/issues"
+    },
+    "author": {
+        "name": "pji2918",
+        "url": "https://github.com/pji2918"
+    },
     "publishConfig": {
         "access": "public"
     },
@@ -46,6 +66,11 @@
         "runtime": {
             "name": "node",
             "version": "26.15.0",
+            "onFail": "download"
+        },
+        "packageManager": {
+            "name": "pnpm",
+            "version": "12.29.0",
             "onFail": "download"
         }
     }

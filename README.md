@@ -1,20 +1,22 @@
+**English** | [한국어](README.ko.md)
+
 # @lnkcnt/mcp-server
 
-lnkcnt를 LLM으로 이용하세요!
+Use lnkcnt with LLMs!
 
-## 요구 사항
+## Requirements
 
-- Node.js 22 이상
+- Node.js 22 or later
 
-## 실행
+## Usage
 
 ```sh
 npx -y @lnkcnt/mcp-server <lnkcnt-instance-url>
 ```
 
-lnkcnt 인스턴스 URL(`http` 또는 `https`)은 필수 인자입니다.
+The lnkcnt instance URL (`http` or `https`) is a required argument.
 
-MCP 클라이언트(Codex, Claude Code, Antigravity 등)에 등록하는 예시:
+Example of registering the server with an MCP client (Codex, Claude Code, Antigravity, etc.):
 
 ```json
 {
@@ -27,27 +29,25 @@ MCP 클라이언트(Codex, Claude Code, Antigravity 등)에 등록하는 예시:
 }
 ```
 
-## 포함된 도구
+## Included tools
 
-- `shorten_url`: URL 단축 (파라미터: `url`)
-- `get_url_info`: 관리 ID로 정보 얻기 (파라미터: `manageId`)
-- `report_url`: URL 신고 (파라미터: `shortId`, `reason`, `message`)
-- `get_url_stats`: 관리 ID로 기간별 통계 얻기 (파라미터: `manageId`, `startYear`, `startMonth`, `endYear`, `endMonth`)
+- `shorten_url`: Shorten a URL (parameter: `url`)
+- `get_url_info`: Get information by management ID (parameter: `manageId`)
+- `report_url`: Report a URL (parameters: `shortId`, `reason`, `message`)
+- `get_url_stats`: Get statistics by period using a management ID (parameters: `manageId`, `startYear`, `startMonth`, `endYear`, `endMonth`)
 
-> 참고: `get_url_info`, `get_url_stats`의 `id` 파라미터는 `manageId`로, `report_url`의 `id` 파라미터는 `shortId`로 변경되었습니다.
+## Development
 
-## 개발
+Requires pnpm.
 
-pnpm이 필요합니다.
-
-1. 의존성 설치
+1. Install dependencies
 
     `pnpm install`
 
-2. 빌드
+2. Build
 
     `pnpm build`
 
-3. 빌드 결과 실행
+3. Run the build output
 
     `pnpm start <lnkcnt-instance-url>`

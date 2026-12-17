@@ -6,12 +6,20 @@ Use lnkcnt with LLMs!
 
 ## Requirements
 
-- Node.js 22 or later
+- One of the following JavaScript runtimes
+    - Node.js 22+ (recommended)
+    - Deno 2.9+
+    - Bun 1.4+
 
 ## Usage
 
 ```sh
+# Node.js
 npx -y @lnkcnt/mcp-server <lnkcnt-instance-url>
+# Bun
+bunx --bun @lnkcnt/mcp-server <lnkcnt-instance-url>
+# Deno
+deno run --allow-read --allow-net npm:@lnkcnt/mcp-server <lnkcnt-instance-url>
 ```
 
 The lnkcnt instance URL (`http` or `https`) is a required argument.
@@ -24,6 +32,38 @@ Example of registering the server with an MCP client (Codex, Claude Code, Antigr
         "lnkcnt-mcp-server": {
             "command": "npx",
             "args": ["-y", "@lnkcnt/mcp-server", "<lnkcnt-instance-url>"]
+        }
+    }
+}
+```
+
+With Bun:
+
+```json
+{
+    "mcpServers": {
+        "lnkcnt-mcp-server": {
+            "command": "bunx",
+            "args": ["--bun", "@lnkcnt/mcp-server", "<lnkcnt-instance-url>"]
+        }
+    }
+}
+```
+
+With Deno:
+
+```json
+{
+    "mcpServers": {
+        "lnkcnt-mcp-server": {
+            "command": "deno",
+            "args": [
+                "run",
+                "--allow-read",
+                "--allow-net",
+                "npm:@lnkcnt/mcp-server",
+                "<lnkcnt-instance-url>"
+            ]
         }
     }
 }

@@ -9,7 +9,7 @@
         "lnkcnt"
     ],
     "type": "module",
-    "version": "1.0.2",
+    "version": "1.0.3",
     "license": "MIT",
     "repository": {
         "type": "git",
@@ -35,7 +35,23 @@
         "dist"
     ],
     "engines": {
-        "node": ">=22.0.0"
+        "runtime": [
+            {
+                "name": "node",
+                "version": ">=22.0.0 <27.0.0",
+                "onFail": "download"
+            },
+            {
+                "name": "deno",
+                "version": ">=2.9.0 <3.0.0",
+                "onFail": "ignore"
+            },
+            {
+                "name": "bun",
+                "version": ">=1.4.0 <2.0.0",
+                "onFail": "ignore"
+            }
+        ]
     },
     "scripts": {
         "prepack": "pnpm build",

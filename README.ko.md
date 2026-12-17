@@ -6,12 +6,20 @@ lnkcnt를 LLM으로 이용하세요!
 
 ## 요구 사항
 
-- Node.js 22 이상
+- 다음 JavaScript 런타임 중 하나
+    - Node.js 22 이상 (권장)
+    - Deno 2.9 이상
+    - Bun 1.4 이상
 
 ## 실행
 
 ```sh
+# Node.js
 npx -y @lnkcnt/mcp-server <lnkcnt-instance-url>
+# Bun
+bunx --bun @lnkcnt/mcp-server <lnkcnt-instance-url>
+# Deno
+deno run --allow-read --allow-net npm:@lnkcnt/mcp-server <lnkcnt-instance-url>
 ```
 
 lnkcnt 인스턴스 URL(`http` 또는 `https`)은 필수 인자입니다.
@@ -24,6 +32,38 @@ MCP 클라이언트(Codex, Claude Code, Antigravity 등)에 등록하는 예시:
         "lnkcnt-mcp-server": {
             "command": "npx",
             "args": ["-y", "@lnkcnt/mcp-server", "<lnkcnt-instance-url>"]
+        }
+    }
+}
+```
+
+Bun으로 실행하는 경우:
+
+```json
+{
+    "mcpServers": {
+        "lnkcnt-mcp-server": {
+            "command": "bunx",
+            "args": ["--bun", "@lnkcnt/mcp-server", "<lnkcnt-instance-url>"]
+        }
+    }
+}
+```
+
+Deno로 실행하는 경우:
+
+```json
+{
+    "mcpServers": {
+        "lnkcnt-mcp-server": {
+            "command": "deno",
+            "args": [
+                "run",
+                "--allow-read",
+                "--allow-net",
+                "npm:@lnkcnt/mcp-server",
+                "<lnkcnt-instance-url>"
+            ]
         }
     }
 }

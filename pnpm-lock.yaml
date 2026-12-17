@@ -7,7 +7,7 @@ importers:
     configDependencies: {}
     packageManagerDependencies:
       pnpm:
-        specifier: 12.29.0
+        specifier: '>=12.29.0'
         version: 12.29.0
 
 packages:
@@ -190,7 +190,7 @@ importers:
   .:
     dependencies:
       '@modelcontextprotocol/server':
-        specifier: 2.5.0
+        specifier: ^2.5.0
         version: 2.5.0
       ky:
         specifier: ^2.3.0
@@ -221,7 +221,7 @@ importers:
         specifier: ^2.7.0
         version: 2.7.0
       node:
-        specifier: runtime:26.15.0
+        specifier: runtime:^26.15.0
         version: runtime:26.15.0
       prettier:
         specifier: ^3.10.3
